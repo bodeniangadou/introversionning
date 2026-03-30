@@ -1,1 +1,0 @@
-document.getElementById("bouton").addEventListener("click",)

@@ -1,6 +1,0 @@
-<script>
-
-docu
-
-
-</script>
